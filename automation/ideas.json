@@ -1,0 +1,22 @@
+{
+  "_note": "Ledger of every video idea. The scheduled run reads this, picks a NEW idea that builds on an existing one, and appends it here. Never repeat a slug.",
+  "series": "Startup thinking, in 30 seconds",
+  "style": { "format": "16x9 animated explainer, 20-50 s", "palette": { "ink": "#0E1116", "paper": "#F2EDE4", "amber": "#FFB020" }, "fonts": "Georgia Bold + Segoe UI", "bpm": 96 },
+  "source_repo": "https://github.com/SixArm/startup-business-guide (topics: see startup-business-guide/index.md)",
+  "ideas": [
+    { "slug": "first-principles-thinking", "title": "First principles thinking", "status": "rendered", "builds_on": null, "hook": "Analogy vs first principles" },
+    { "slug": "aristotle-foundations", "title": "Aristotle and foundations", "status": "rendered", "builds_on": "first-principles-thinking", "hook": "Battery cost example" },
+    { "slug": "spade-decision-framework", "title": "SPADE decision framework", "status": "rendered", "builds_on": "first-principles-thinking", "hook": "Fact or habit?" },
+    { "slug": "whats-your-square", "title": "What's your square? (nine dots)", "status": "rendered", "builds_on": null, "hook": "Connect 9 dots with 4 lines" }
+  ],
+  "candidate_pool": [
+    "Pareto principle (80/20) as a first-principles filter",
+    "Decision record: write down why you decided",
+    "Thinking hats",
+    "Creative thinking techniques (SCAMPER)",
+    "Unknown unknowns",
+    "Think outside the box: origin of the nine dots",
+    "Risks, Actions, Issues, Decisions (RAID)",
+    "Decision tree"
+  ]
+}

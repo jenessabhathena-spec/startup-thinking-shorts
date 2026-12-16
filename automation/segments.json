@@ -1,0 +1,11 @@
+{
+  "_note": "Cut points in beats (u) of the full film. Seconds = offset + u * period (see first-principles/beats.json: offset 0.00135, period 0.625001).",
+  "offset": 0.00135,
+  "period": 0.625001,
+  "shorts": [
+    { "slug": "first-principles-thinking", "parts": [[28, 102]] },
+    { "slug": "aristotle-foundations", "parts": [[103.5, 156]] },
+    { "slug": "spade-decision-framework", "parts": [[159, 196.8]] },
+    { "slug": "whats-your-square", "parts": [[0, 27.5], [200, 216]] }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "schedule": "weekdays 09:00 local",
+  "autopost": false,
+  "instagram": { "account": "TODO: ask the owner", "format": "REELS" },
+  "_note": "autopost stays false until the owner approves the first few videos."
+}
