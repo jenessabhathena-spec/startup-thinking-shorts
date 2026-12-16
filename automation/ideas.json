@@ -1,22 +1,46 @@
 {
-  "_note": "Ledger of every video idea. The scheduled run reads this, picks a NEW idea that builds on an existing one, and appends it here. Never repeat a slug.",
+  "_note": "Ledger of every video idea. The scheduled run reads this, picks a NEW idea that builds on an existing one, and appends it here. Never repeat a slug. Never edit or delete existing entries except status/paths of the idea being made.",
   "series": "Startup thinking, in 30 seconds",
-  "style": { "format": "16x9 animated explainer, 20-50 s", "palette": { "ink": "#0E1116", "paper": "#F2EDE4", "amber": "#FFB020" }, "fonts": "Georgia Bold + Segoe UI", "bpm": 96 },
+  "reel_standard": {
+    "format": "vertical 9:16, 1080x1920, 30 fps, 20-30 s, h264 mp4 with AAC audio",
+    "look": "poster / neo-brutalist: slammed poster type stacks with hard offset shadows, stamps, circle and rect wipes, flat colour fields, thick ink outlines",
+    "palette": { "blue": "#2433FF", "cream": "#FFF3DC", "yellow": "#FFE23B", "ink": "#0C0C14", "red": "#FF5A3C", "red_use": "wrong marks only (crosses, 'wrong' stamps)" },
+    "fonts": { "display": "Arial Black", "ui": "Segoe UI Bold", "accent": "Georgia Italic" },
+    "safe_area": { "x": [72, 930], "y": [250, 1490], "note": "all text inside this box; Instagram UI covers the rest" },
+    "structure": "hook in the first 2 s, one idea, one example, one takeaway stamp, end card with series name",
+    "tooling": "motion-reel skill; impeccable design principles; reuse reel-first-principles/film.js helpers when present",
+    "critique_rounds": 3,
+    "render_rule": "only one render process at a time on this machine"
+  },
+  "style_v1": { "format": "16x9 animated explainer, 20-50 s", "palette": { "ink": "#0E1116", "paper": "#F2EDE4", "amber": "#FFB020" }, "fonts": "Georgia Bold + Segoe UI", "bpm": 96, "note": "superseded by reel_standard; kept for the record" },
   "source_repo": "https://github.com/SixArm/startup-business-guide (topics: see startup-business-guide/index.md)",
   "ideas": [
-    { "slug": "first-principles-thinking", "title": "First principles thinking", "status": "rendered", "builds_on": null, "hook": "Analogy vs first principles" },
-    { "slug": "aristotle-foundations", "title": "Aristotle and foundations", "status": "rendered", "builds_on": "first-principles-thinking", "hook": "Battery cost example" },
-    { "slug": "spade-decision-framework", "title": "SPADE decision framework", "status": "rendered", "builds_on": "first-principles-thinking", "hook": "Fact or habit?" },
-    { "slug": "whats-your-square", "title": "What's your square? (nine dots)", "status": "rendered", "builds_on": null, "hook": "Connect 9 dots with 4 lines" }
+    { "slug": "first-principles-thinking", "title": "First principles thinking", "status": "rendered", "version": "v1", "format": "16x9", "builds_on": null, "hook": "Analogy vs first principles" },
+    { "slug": "aristotle-foundations", "title": "Aristotle and foundations", "status": "rendered", "version": "v1", "format": "16x9", "builds_on": "first-principles-thinking", "hook": "Battery cost example" },
+    { "slug": "spade-decision-framework", "title": "SPADE decision framework", "status": "rendered", "version": "v1", "format": "16x9", "builds_on": "first-principles-thinking", "hook": "Fact or habit?" },
+    { "slug": "whats-your-square", "title": "What's your square? (nine dots)", "status": "rendered", "version": "v1", "format": "16x9", "builds_on": null, "hook": "Connect 9 dots with 4 lines" },
+    { "slug": "first-principles-reel", "title": "First principles thinking (vertical reel remake)", "status": "planned", "version": "v2", "format": "9:16", "builds_on": "first-principles-thinking", "hook": "Everyone copies. Almost nobody asks why.", "path": null }
   ],
   "candidate_pool": [
-    "Pareto principle (80/20) as a first-principles filter",
-    "Decision record: write down why you decided",
-    "Thinking hats",
-    "Creative thinking techniques (SCAMPER)",
-    "Unknown unknowns",
-    "Think outside the box: origin of the nine dots",
-    "Risks, Actions, Issues, Decisions (RAID)",
-    "Decision tree"
+    { "title": "Pareto principle (80/20) as a first-principles filter", "topic": "topics/the-pareto-principle", "hook": "20% of your work makes 80% of your results. Which 20%?" },
+    { "title": "Decision record: write down why you decided", "topic": "topics/decision-record", "hook": "You will forget why you decided. Write it down in 3 lines." },
+    { "title": "Thinking hats", "topic": "topics/thinking-hats", "hook": "Six hats, one meeting, zero arguments." },
+    { "title": "Creative thinking techniques (SCAMPER)", "topic": "topics/scamper", "hook": "Seven verbs that turn any product into a new one." },
+    { "title": "Unknown unknowns", "topic": "topics/unknown-unknowns", "hook": "The risk that sinks you is the one you cannot list." },
+    { "title": "Think outside the box: origin of the nine dots", "topic": "topics/whats-your-square", "hook": "There was never a box. You drew it." },
+    { "title": "Risks, Actions, Issues, Decisions (RAID)", "topic": "topics/risks-actions-issues-decisions", "hook": "Four words that keep a project from drifting." },
+    { "title": "Decision tree", "topic": "topics/decision-tree", "hook": "Draw the choice. The answer is often on the page." },
+    { "title": "Seventh Generation Principle", "topic": "topics/seventh-generation-principle", "hook": "Will this decision still be good 200 years from now?" },
+    { "title": "OODA loop", "topic": "topics/ooda-loop", "hook": "Whoever loops faster wins. Here is the loop." },
+    { "title": "Five Whys analysis", "topic": "topics/five-whys-analysis", "hook": "Ask why five times. The real problem is at the bottom." },
+    { "title": "Minimum viable product (MVP)", "topic": "topics/minimum-viable-product", "hook": "Your first version should embarrass you a little." },
+    { "title": "Validated learning", "topic": "topics/validated-learning", "hook": "Progress is what you learned, not what you built." },
+    { "title": "Flywheel effects", "topic": "topics/flywheel-effects", "hook": "The first push is hard. The hundredth does itself." },
+    { "title": "Moat effects", "topic": "topics/moat-effects", "hook": "A good idea gets copied by Friday. What stops them?" },
+    { "title": "SWOT analysis", "topic": "topics/swot-analysis", "hook": "Four boxes. Two are about you, two are not." },
+    { "title": "Data beats emotions", "topic": "topics/data-beats-emotions", "hook": "You feel certain. The numbers disagree." },
+    { "title": "Kaizen", "topic": "topics/kaizen", "hook": "1% better every day beats one big overhaul." },
+    { "title": "North Star", "topic": "topics/north-star", "hook": "One number every decision points at." },
+    { "title": "OODA loop v DMAIC cycle v PDCA spiral", "topic": "topics/ooda-loop-v-dmaic-cycle-v-pdca-spiral", "hook": "Three loops. Which one fits your problem?" }
   ]
 }

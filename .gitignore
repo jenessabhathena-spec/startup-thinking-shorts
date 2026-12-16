@@ -3,3 +3,6 @@ out/
 *.env
 .env*
 first-principles/fonts/*.ttf
+
+reel-first-principles/fonts/*.ttf
+*.wav

@@ -1,0 +1,1 @@
+R1: fixed 16:9 contact bug, tiny pills/cards, empty slab area. R2: fixed pre-wipe empty scene 2 text, scene 4 line vs pill overlap, loop frame. R3: verified hook/solve sheets. Scores hook 8, phone readability 8, motion 8, variety 8, brand 8, sync 8.
